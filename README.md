@@ -1,5 +1,10 @@
 # The Funniest 'Did You Run the Tests?' Excuse — v2
 
+[![make.fun](https://make.fun/badge/competition/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)](https://make.fun/c/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![make.fun](https://make.fun/badge/entry/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)](https://make.fun/c/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![make.fun](https://make.fun/badge/leaderboard/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)](https://make.fun/c/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+
+
 Bismillah. Entry for the Make.fun competition
 `u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba`
 ([bounty page](https://make.fun/c/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)).
